@@ -1,0 +1,2 @@
+- **V 1.0.0**
+    - Plugin released for version 5.0 → 5.8
