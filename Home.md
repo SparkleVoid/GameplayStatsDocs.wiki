@@ -13,3 +13,6 @@ Clamping boundaries can be safely modified at runtime to accommodate buffs, debu
 
 * **Defensive Asset Validation:** Overrides `IsDataValid` within the editor environment to catch duplicate tags, invalid tag structures, or out-of-range boundary math before runtime.
 
+<img width="381" height="365" alt="image" src="https://github.com/user-attachments/assets/1f0db808-3a6b-4039-a6f7-823c73450246" />
+
+
